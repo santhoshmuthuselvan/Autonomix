@@ -10,6 +10,7 @@
         "build": "npm run build:frontend && npm run build:backend",
         "build:frontend": "cd frontend && npm run build",
         "build:backend": "cd backend && npm run build",
+        "test": "node --test tests/*.test.mjs",
         "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
     },
     "devDependencies": {

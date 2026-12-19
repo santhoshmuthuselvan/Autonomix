@@ -1,1 +1,6 @@
-export { supabase, supabaseAdmin } from './client';
+export {
+    createAnonClient,
+    createUserClient,
+    createAdminClient,
+    isSupabaseConfigured,
+} from './client';
